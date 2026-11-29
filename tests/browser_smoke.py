@@ -3,6 +3,7 @@
 import json
 import os
 from pathlib import Path
+import re
 import socket
 import subprocess
 import sys
@@ -85,7 +86,8 @@ def inspect(screenshots=None):
                 page.get_by_text("Browser screenshot", exact=True).click()
                 image = page.get_by_role("img", name="The completed fields in the isolated practice form")
                 expect(image).to_be_visible()
-                page.wait_for_function("(element) => element.complete && element.naturalWidth > 0", arg=image.element_handle())
+                expect(image).to_have_js_property("complete", True)
+                expect(image).not_to_have_js_property("naturalWidth", 0)
                 if screenshots:
                     src = image.get_attribute("src")
                     assert src
@@ -115,7 +117,7 @@ def inspect(screenshots=None):
                     expect(page.locator(".welcome-art canvas")).to_be_visible()
                     page.screenshot(path=Path(screenshots) / "welcome.png", animations="disabled")
                 page.evaluate("window.scrollTo(0, 185)")
-                page.wait_for_function("document.querySelector('.welcome-art').style.transform.includes('scale(')")
+                expect(page.locator(".welcome-art")).to_have_attribute("style", re.compile(r"scale\("))
                 page.get_by_role("button", name="Fill a browser form").click()
                 expect(page.get_by_text("Fill and read back each field")).to_be_visible()
                 assert not errors, errors
