@@ -1,0 +1,9 @@
+.git
+.autopilot
+.venv
+**/__pycache__
+.env*
+web/node_modules
+web/.next
+web/out
+docs

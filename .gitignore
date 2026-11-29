@@ -1,0 +1,15 @@
+.autopilot/
+.venv/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.pytest_cache/
+.env
+.env.*
+!.env.example
+web/.next/
+web/next-env.d.ts
+web/out/
+web/node_modules/
+web/test-results/
+web/playwright-report/
