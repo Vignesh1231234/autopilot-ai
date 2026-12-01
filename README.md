@@ -139,3 +139,69 @@ npm --prefix web run build
 The browser check uses a temporary companion and tests the real dashboard, approval flow, WebSocket evidence, form filling, workflow editor, and mobile layout. Pass `docs/screenshots` to the browser check to refresh the still gallery.
 
 Bring a reproducible workflow, a failing regression test, or an improvement to the Windows experience. Read the [contribution guide](CONTRIBUTING.md) for tool scope and verification requirements.
+
+<!-- readme-detail:start -->
+## 🧩 Detailed project map
+
+<table>
+  <tr>
+    <td width="42%" align="center">
+      <img src="assets/readme-polish-banner.svg" alt="Animated autopilot-ai project banner" width="100%">
+    </td>
+    <td width="58%" valign="middle">
+      <h3>autopilot-ai</h3>
+      <p><b>GitHub repo:</b> <a href="https://github.com/Vignesh1231234/autopilot-ai">Vignesh1231234/autopilot-ai</a><br><b>Default branch:</b> <code>main</code></p>
+      <p>This section is generated from <b>real repository contents</b>; no fake screenshots, videos, tests, licenses, or commands are added.</p>
+    </td>
+  </tr>
+</table>
+
+### 🔎 What to inspect first
+
+**README files found**
+- `README.md`
+
+**Source / docs / asset directories found**
+- `docs`
+- `tests`
+- `assets`
+
+**Build / project manifests found**
+- `requirements.txt`
+- `Dockerfile`
+- `compose.yml`
+
+**License files found**
+- `LICENSE`
+
+### 🎬 Photos, videos, and animation
+
+**Generated animation**
+- `assets/readme-polish-banner.svg` — GitHub-safe animated SVG banner, with `prefers-reduced-motion` support.
+
+**Real project photos / videos already in the repo** (7 found)
+- `docs/screenshots/autopilot-demo.gif`
+- `docs/screenshots/browser-evidence.png`
+- `docs/screenshots/control-room.png`
+- `docs/screenshots/mobile.png`
+- `docs/screenshots/welcome.png`
+- `docs/screenshots/workflows.png`
+- `web/public/mark.svg`
+
+**Rule:** real attached photos/videos are referenced only when present; repos without source media keep a “add real screenshot/recording” note instead of fabricated media.
+
+### 🚀 Review flow
+
+1. Start with this repo's original **README.md** and `docs/`.
+2. Inspect the actual source/manifests listed above.
+3. Use the repo's own documented install / build / test commands; nothing here invents commands.
+4. Check `git diff`, run tests, and review media paths before publishing.
+
+### ✅ Review checklist
+
+- [ ] README stays accurate after adding badges/media/animation
+- [ ] No fake screenshots, recordings, CI status, license, or install commands
+- [ ] Real photos/videos are committed in-repo and linked with working relative paths
+- [ ] Animated SVG is valid XML and respects `prefers-reduced-motion`
+- [ ] `git diff --check` is clean
+<!-- readme-detail:end -->
