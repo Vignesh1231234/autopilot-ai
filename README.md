@@ -1,3 +1,24 @@
+<!-- readme-polish:start -->
+<p align="center">
+  <img src="assets/readme-polish-banner.svg" alt="Animated autopilot-ai project banner" width="100%">
+</p>
+<p align="center">
+  <a href="https://github.com/Vignesh1231234/autopilot-ai"><img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-Vignesh1231234%2Fautopilot--ai-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai"><img alt="Default branch" src="https://img.shields.io/badge/branch-main-2ea44f?style=for-the-badge&logo=git&logoColor=white"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai"><img alt="Top language" src="https://img.shields.io/github/languages/top/Vignesh1231234/autopilot-ai?style=for-the-badge"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Vignesh1231234/autopilot-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Vignesh1231234/autopilot-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai/issues"><img alt="Issues" src="https://img.shields.io/github/issues/Vignesh1231234/autopilot-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Vignesh1231234/autopilot-ai?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Vignesh1231234/autopilot-ai/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Vignesh1231234/autopilot-ai?style=for-the-badge"></a>
+</p>
+
+## 🎬 Project showcase
+
+_No project photos/videos found in this repo yet. Add real screenshots or a short recording here when available._
+
+<!-- readme-polish:end -->
+
 <p align="center"><img src="web/public/mark.svg" width="80" height="80" alt="AutoPilot AI emblem"></p>
 
 <h1 align="center">AutoPilot AI</h1>
